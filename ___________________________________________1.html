@@ -1,0 +1,851 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>جزئیات محصول — چاپ باستانی</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6c9dd4a988d29b1e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#FFD400',
+        'brand-red': '#E52323',
+        'brand-black': '#171717',
+        'brand-white': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#FFD400',
+        'light-on-primary': '#171717',
+        'light-primary-container': '#FFF0C6',
+        'light-on-primary-container': '#231B00',
+        'light-secondary': '#E52323',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDEA',
+        'light-on-secondary-container': '#410002',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F0EF',
+        'light-surface-container': '#E5E2E1',
+        'light-surface-container-high': '#313030',
+        'light-on-surface': '#171717',
+        'light-on-surface-variant': '#5F5E5E',
+        'light-outline': '#787776',
+        'light-outline-variant': '#E5E2E1',
+        'light-error': '#C00010',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '56px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- نوار اطلاع‌رسانی بالای صفحه -->
+  <div class="bg-brand-black text-brand-white border-b border-light-surface-container-high">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 text-label-sm">
+      <div class="flex items-center gap-2">
+        <span class="bg-light-secondary text-light-on-secondary px-2 py-0.5 rounded font-label text-label-sm">فروش ویژه</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-white">تخفیف تا ۳۰٪ روی بسته‌های ترکیبی محصول + فایل طراحی | کد تخفیف: <span class="font-mono text-brand-yellow">BASTANI20</span></span>
+      </div>
+      <div class="flex items-center gap-4 text-brand-white">
+        <a href="../home/Home.html#custom-services" class="hover:text-brand-yellow transition-colors duration-state-change">سفارش اختصاصی</a>
+        <span aria-hidden="true" class="text-light-on-surface-variant">|</span>
+        <a href="#footer-contact" class="hover:text-brand-yellow transition-colors duration-state-change flex items-center gap-1 tabular-nums">
+          <span class="material-symbols-outlined text-title-md text-brand-yellow" aria-hidden="true">call</span>
+          <span>پشتیبانی: ۰۹۳۸</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- هدر اصلی مشکی -->
+  <header class="bg-brand-black text-brand-white sticky top-0 z-40 border-b border-light-surface-container-high">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <div class="w-11 h-11 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"></path>
+            <path d="M12 3V21M4 7L12 11.5L20 7" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-white leading-tight">چاپ باستانی</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brand-yellow tracking-wider">CHAP BASTANI</span>
+        </div>
+      </a>
+
+      <div class="flex-1 min-w-[260px] max-w-xl order-3 lg:order-2">
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="event.preventDefault();" class="flex items-center bg-light-surface rounded overflow-hidden border border-light-outline-variant focus-within:border-light-primary">
+          <input type="search" aria-label="جست‌وجو در محصولات چاپ باستانی" placeholder="جست‌وجوی کیف چرم، ماگ، تخته شاسی، فایل CDR..." class="w-full bg-transparent border-0 px-4 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+          <button type="submit" aria-label="جست‌وجو" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-4 py-2.5 hover:opacity-90 cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+        </form>
+      </div>
+
+      <div class="flex items-center gap-3 order-2 lg:order-3">
+        <a href="../home/Home.html" class="inline-flex items-center gap-2 px-3.5 py-2 rounded border border-light-surface-container-high hover:border-brand-yellow text-brand-white transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+          <span class="font-label text-label-lg hidden sm:inline">صفحه اصلی</span>
+        </a>
+        <button type="button" onclick="toggleCartDrawer()" aria-label="مشاهده سبد خرید" class="relative inline-flex items-center gap-2 bg-light-primary text-light-on-primary px-4 py-2 rounded font-label text-label-lg hover:opacity-90 cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+          <span class="hidden sm:inline">سبد خرید</span>
+          <span id="cart-count-badge" class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-brand-black text-brand-white font-label text-label-sm tabular-nums">۱</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- منوی دسته‌بندی‌ها -->
+    <nav aria-label="منوی دسته‌بندی محصولات" class="bg-light-surface-container-high text-brand-white border-t border-light-surface-container-high">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-4 overflow-x-auto py-2.5">
+        <ul class="flex items-center gap-5 whitespace-nowrap font-label text-label-lg">
+          <li><a href="../home/Home.html#categories" class="hover:text-brand-yellow transition-colors">همه دسته‌بندی‌ها</a></li>
+          <li><button type="button" onclick="loadProduct(&#39;leather-bag&#39;)" class="hover:text-brand-yellow cursor-pointer">محصولات چرمی</button></li>
+          <li><button type="button" onclick="loadProduct(&#39;coloring-kit&#39;)" class="hover:text-brand-yellow cursor-pointer">محصولات رنگ‌آمیزی</button></li>
+          <li><button type="button" onclick="loadProduct(&#39;custom-mug&#39;)" class="hover:text-brand-yellow cursor-pointer">ماگ و لیوان</button></li>
+          <li><button type="button" onclick="loadProduct(&#39;chassis-photo&#39;)" class="hover:text-brand-yellow cursor-pointer">عکس روی شاسی</button></li>
+          <li><button type="button" onclick="loadProduct(&#39;embossed-sign&#39;)" class="hover:text-brand-yellow cursor-pointer">تابلوهای برجسته</button></li>
+          <li><button type="button" onclick="loadProduct(&#39;cdr-pack&#39;)" class="hover:text-brand-yellow cursor-pointer">فایل‌های دیجیتال</button></li>
+        </ul>
+        <a href="../home/Home.html#special-discounts" class="shrink-0 inline-flex items-center gap-1 bg-light-secondary text-light-on-secondary px-3 py-1 rounded font-label text-label-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_offer</span>
+          <span>تخفیف‌های ویژه</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+    <!-- مسیر راهنما و انتخاب سریع صفحه محصول -->
+    <div class="bg-light-surface-container-low border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+        <nav aria-label="مسیر صفحه" class="flex items-center gap-2 text-label-sm text-light-on-surface-variant">
+          <a href="../home/Home.html" class="hover:text-brand-black">صفحه اصلی</a>
+          <span aria-hidden="true">/</span>
+          <span id="bc-category">تابلوهای برجسته</span>
+          <span aria-hidden="true">/</span>
+          <span id="bc-title" class="text-light-on-surface font-semibold">تابلو برجسته دکوراتیو و تبلیغاتی پلکسی</span>
+        </nav>
+
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="text-label-sm text-light-on-surface-variant">نمایش صفحه اختصاصی محصول:</span>
+          <button type="button" onclick="loadProduct(&#39;custom-mug&#39;)" id="sw-custom-mug" class="px-3 py-1 rounded bg-brand-black text-brand-white font-label text-label-sm cursor-pointer">ماگ عکس‌دار</button>
+          <button type="button" onclick="loadProduct(&#39;coloring-kit&#39;)" id="sw-coloring-kit" class="px-3 py-1 rounded bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-sm cursor-pointer">دلق رنگ‌آمیزی</button>
+          <button type="button" onclick="loadProduct(&#39;chassis-photo&#39;)" id="sw-chassis-photo" class="px-3 py-1 rounded bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-sm cursor-pointer">تخته شاسی</button>
+          <button type="button" onclick="loadProduct(&#39;leather-bag&#39;)" id="sw-leather-bag" class="px-3 py-1 rounded bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-sm cursor-pointer">کیف چرم</button>
+          <button type="button" onclick="loadProduct(&#39;embossed-sign&#39;)" id="sw-embossed-sign" class="px-3 py-1 rounded bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-sm cursor-pointer">تابلو برجسته</button>
+          <button type="button" onclick="loadProduct(&#39;cdr-pack&#39;)" id="sw-cdr-pack" class="px-3 py-1 rounded bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-sm cursor-pointer">فایل CDR</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- بخش اصلی جزئیات محصول -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+      <!-- ستون راست: گالری تصاویر و پیش‌نمایش شخصی‌سازی -->
+      <div class="lg:col-span-5 flex flex-col gap-4">
+        <div class="relative aspect-square bg-light-surface-container-low rounded-lg border border-light-outline-variant overflow-hidden">
+          <img id="pd-main-img" src="https://lh3.googleusercontent.com/aida/ALJJyrD4n25FukOL0rE2yaIVTT6PZrT_96J1Y-sFHZb7NxFyZlZPHl9VEiCIpXAzyDc7-nq1nfZTrmGswx9jlo1RdTsfTI6td62euynQOJiHr0razrfKhw8a-aWimrKPRCNm3ghiNiTSb1BdWzX6ODfaciY9EA08p_roBdio3OLMs84W6E7n1-uYuHFmle_2JXtA6nPKdwSjosLUWi0hWEFtxRFGrX8isI30VBToMD-seyf3lmQbazE" alt="تصویر محصول" class="w-full h-full object-cover" data-stitch-original-src="d8ea071f37e33a90===../../images/cat_signage.jpg">
+          <span id="pd-discount-badge" class="absolute top-4 right-4 bg-light-secondary text-light-on-secondary px-3 py-1 rounded font-label text-label-sm tabular-nums">۲۵٪ صرفه‌جویی</span>
+          <!-- پیش‌نمایش تصویر آپلود شده روی محصول -->
+          <div id="pd-custom-overlay" class="hidden absolute inset-6 border-2 border-dashed border-light-primary bg-brand-black/40 rounded flex flex-col items-center justify-center p-4 text-center">
+            <img id="pd-custom-preview-img" src alt="پیش‌نمایش طرح شما" class="max-h-48 rounded border-2 border-light-primary object-contain">
+            <span class="mt-2 bg-light-primary text-light-on-primary px-3 py-1 rounded font-label text-label-sm">پیش‌نمایش طرح اختصاصی شما</span>
+          </div>
+        </div>
+
+        <!-- تصاویر بندانگشتی گالری -->
+        <div class="grid grid-cols-4 gap-3">
+          <button type="button" onclick="setGalleryImage(&#39;../../images/cat_signage.jpg&#39;)" class="aspect-square rounded border-2 border-brand-black overflow-hidden bg-light-surface-container-low cursor-pointer">
+            <img id="thumb-1" src="https://lh3.googleusercontent.com/aida/ALJJyrD4n25FukOL0rE2yaIVTT6PZrT_96J1Y-sFHZb7NxFyZlZPHl9VEiCIpXAzyDc7-nq1nfZTrmGswx9jlo1RdTsfTI6td62euynQOJiHr0razrfKhw8a-aWimrKPRCNm3ghiNiTSb1BdWzX6ODfaciY9EA08p_roBdio3OLMs84W6E7n1-uYuHFmle_2JXtA6nPKdwSjosLUWi0hWEFtxRFGrX8isI30VBToMD-seyf3lmQbazE" alt="نمای اول" class="w-full h-full object-cover" data-stitch-original-src="d8ea071f37e33a90===../../images/cat_signage.jpg">
+          </button>
+          <button type="button" onclick="setGalleryImage(&#39;../../images/hero_banner.jpg&#39;)" class="aspect-square rounded border border-light-outline-variant hover:border-brand-black overflow-hidden bg-light-surface-container-low cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRWxEyu2fEb61vahfozyeyNh5IORBFJSPRA5-IYxwMCBylDfebvqIASvzGNOAY26ab6xTfBwR0X8DoMyEcdZxYIUNrYd7fxaDiIr8uaNvEBGBcAWsSai52Nm8ZQJvc6It5PHKl7pcrcA2p1-1lIqGdccAbLI56-qL3FWCrZRF3HJPtc9ONuzVmZi2RFlNwFBvqezT9K7zTr7oVBwTrol4vDplfEVXK-8q7vzcpKU_mnltTykI" alt="نمای محیطی" class="w-full h-full object-cover" data-stitch-original-src="868780ee3a45ee0b===../../images/hero_banner.jpg">
+          </button>
+          <button type="button" onclick="setGalleryImage(&#39;../../images/custom_studio_banner.jpg&#39;)" class="aspect-square rounded border border-light-outline-variant hover:border-brand-black overflow-hidden bg-light-surface-container-low cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlBzaZXrKfN6TnWT5B4eQcIxRYguhWv3dtgkkFJONl7a1XWGEfmAVqwCLNLozv39ngPZB5AgZa3aoeMu6kMdWwFv2CITajCo8hrc-YMxCn11ZUaTraFZG417ApsHvaKNIICoG8khKdwiCYDsZglQtY3LSIM5VYLjF3BEHVwao-127K8_m3_Nl45-658SEw1kIEL0bUeTzX75ZyL5a98uFDMAbfaCWcOO3SP4AvAeoPbFnGXPZcm70MM_pdUAX5" alt="فرآیند تولید" class="w-full h-full object-cover" data-stitch-original-src="33994efacf5e3d2c===../../images/custom_studio_banner.jpg">
+          </button>
+          <button type="button" onclick="setGalleryImage(&#39;../../images/cat_digital.jpg&#39;)" class="aspect-square rounded border border-light-outline-variant hover:border-brand-black overflow-hidden bg-light-surface-container-low cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYCaiMaPD5_uzrdAVZXWYm6iznJyFLaWWmg75Z2IAGfzBXj6NKIKuJW5xENTJEFR2kE52QqkokWesRDMJIbMu5t_ep76BMutx9OV_tu5PPk6wxiJY_qiV9216uzKExYuJXiHKKiTbyvdIOTME8rfTlzpzs_dmPQONJUmj4iDqurZz9j9MG3en43MZ99QFWJjbkEd26jGuAEVfavP0FcKbt4b5CDMOvWzMWPcv88p8vFk4U0A" alt="فایل طراحی همراه" class="w-full h-full object-cover" data-stitch-original-src="2264a5d3d94cbc95===../../images/cat_digital.jpg">
+          </button>
+        </div>
+      </div>
+
+      <!-- ستون چپ: اطلاعات، انتخاب نوع خرید (تنها یا همراه فایل)، شخصی‌سازی و افزودن به سبد -->
+      <div class="lg:col-span-7 flex flex-col gap-6">
+        <div class="border-b border-light-outline-variant pb-5 flex flex-col gap-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span id="pd-category-pill" class="bg-light-surface-container-low text-light-on-surface px-3 py-1 rounded font-label text-label-sm">تابلوهای برجسته</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">SKU: <span id="pd-sku">CB-SGN-409</span></span>
+          </div>
+          <h1 id="pd-title" data-design-text-token="headline-lg" class="font-headline text-headline-md sm:text-headline-lg text-light-on-surface">
+            تابلو برجسته دکوراتیو و تبلیغاتی پلکسی
+          </h1>
+          <p id="pd-desc" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+            برش لیزری دقیق با دستگاه CO2 روی پلکسی‌گلاس و مولتی‌استایل، مناسب دفاتر، فروشگاه‌ها و دکوراسیون مدرن.
+          </p>
+          <div class="flex items-center gap-4 text-label-sm">
+            <span class="flex items-center gap-1 text-light-on-surface font-semibold">
+              <span class="material-symbols-outlined text-brand-yellow" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="tabular-nums">۴.۹</span> (۲۸ دیدگاه)
+            </span>
+            <span class="text-success font-semibold">موجود و آماده تولید</span>
+          </div>
+        </div>
+
+        <!-- انتخاب حالت خرید: محصول تنها یا همراه فایل طراحی -->
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="font-title text-title-md text-light-on-surface">انتخاب نوع خرید (فیزیکی یا محصول + فایل طراحی)</h2>
+            <span class="bg-light-primary text-light-on-primary px-2.5 py-0.5 rounded font-label text-label-sm">امکان دانلود فوری فایل</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <!-- حالت ۱: فقط محصول -->
+            <label id="opt-physical-card" onclick="selectPurchaseMode(&#39;physical&#39;)" class="bg-light-surface border border-light-outline-variant rounded p-3.5 flex flex-col justify-between gap-2 cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="flex items-center gap-2 font-label text-label-lg">
+                  <input type="radio" name="purchaseMode" value="physical" class="text-brand-black focus:ring-brand-yellow">
+                  <span>خرید محصول فیزیکی تنها</span>
+                </span>
+              </div>
+              <div class="flex items-baseline justify-between pt-2 border-t border-light-outline-variant">
+                <span id="pd-price-physical-old" class="text-label-sm text-light-on-surface-variant line-through tabular-nums">۱,۱۲۰,۰۰۰ تومان</span>
+                <span id="pd-price-physical" class="font-title text-title-lg text-light-on-surface tabular-nums">۹۸۰,۰۰۰ تومان</span>
+              </div>
+            </label>
+
+            <!-- حالت ۲: محصول + فایل طراحی -->
+            <label id="opt-combo-card" onclick="selectPurchaseMode(&#39;combo&#39;)" class="bg-light-primary-container border-2 border-brand-black rounded p-3.5 flex flex-col justify-between gap-2 cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="flex items-center gap-2 font-label text-label-lg text-light-on-primary-container">
+                  <input type="radio" name="purchaseMode" value="combo" checked class="text-brand-black focus:ring-brand-yellow">
+                  <span>محصول + فایل طراحی (.CDR / آماده چاپ)</span>
+                </span>
+              </div>
+              <div class="flex items-baseline justify-between pt-2 border-t border-light-outline-variant">
+                <span id="pd-savings-badge" class="bg-success text-on-success px-2 py-0.5 rounded font-label text-label-sm tabular-nums">۱۸۰,۰۰۰ تومان صرفه‌جویی</span>
+                <span id="pd-price-combo" class="font-title text-title-lg text-light-on-primary-container tabular-nums">۱,۱۵۰,۰۰۰ تومان</span>
+              </div>
+            </label>
+          </div>
+          <p class="text-label-sm text-light-on-surface-variant">
+            با انتخاب گزینه محصول + فایل، لینک دانلود فایل لایه‌باز بلافاصله پس از پرداخت موفق در حساب کاربری شما فعال می‌شود.
+          </p>
+        </div>
+
+        <!-- انتخاب رنگ، سایز و مدل -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block font-label text-label-lg mb-2">انتخاب رنگ / روکش:</label>
+            <div class="flex items-center gap-2 flex-wrap">
+              <button type="button" onclick="selectColor(this, &#39;سفید براق&#39;)" class="px-3 py-1.5 rounded border-2 border-brand-black font-label text-label-sm bg-light-surface cursor-pointer">سفید براق</button>
+              <button type="button" onclick="selectColor(this, &#39;مشکی مات&#39;)" class="px-3 py-1.5 rounded border border-light-outline-variant font-label text-label-sm bg-light-surface cursor-pointer">مشکی مات</button>
+              <button type="button" onclick="selectColor(this, &#39;دسته زرد&#39;)" class="px-3 py-1.5 rounded border border-light-outline-variant font-label text-label-sm bg-light-surface cursor-pointer">دسته زرد</button>
+            </div>
+          </div>
+
+          <div>
+            <label for="pd-size-select" class="block font-label text-label-lg mb-2">انتخاب ابعاد / مدل:</label>
+            <select id="pd-size-select" class="w-full rounded border-light-outline-variant text-body-md">
+              <option>مدل استاندارد (۳۳۰ میلی‌لیتر)</option>
+              <option>مدل حرارتی جادویی</option>
+              <option>بسته دوتایی ست هدیه</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- بخش شخصی‌سازی محصول و آپلود تصویر -->
+        <div id="pd-customization-box" class="border border-light-outline-variant rounded-md p-4 bg-light-surface flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <h3 class="font-title text-title-md flex items-center gap-2">
+              <span class="material-symbols-outlined text-brand-black" aria-hidden="true">upload_file</span>
+              <span>شخصی‌سازی سفارش و آپلود تصویر دلخواه</span>
+            </h3>
+            <span class="text-label-sm text-light-on-surface-variant">فرمت‌های مجاز: JPG, PNG, CDR, PDF</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
+            <input type="file" accept="image/*,.cdr,.pdf" onchange="handleCustomUpload(event)" class="text-body-md border border-dashed border-light-outline rounded p-2.5 w-full">
+            <input type="text" placeholder="متن دلخواه یا توضیحات چاپ (مثلاً تاریخ یا نام)..." class="rounded border-light-outline-variant text-body-md px-3 py-2.5 w-full">
+          </div>
+        </div>
+
+        <!-- انتخاب تعداد و دکمه افزودن به سبد خرید -->
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <div class="flex items-center border border-light-outline-variant rounded overflow-hidden">
+            <button type="button" onclick="changePdQty(1)" class="px-4 py-3 bg-light-surface-container-low hover:bg-light-surface-container font-bold cursor-pointer">+</button>
+            <span id="pd-qty" class="px-5 py-3 font-title text-title-md tabular-nums">۱</span>
+            <button type="button" onclick="changePdQty(-1)" class="px-4 py-3 bg-light-surface-container-low hover:bg-light-surface-container font-bold cursor-pointer">-</button>
+          </div>
+
+          <button type="button" onclick="addCurrentProductToCart()" class="flex-1 min-w-[220px] inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary hover:opacity-90 py-3.5 px-6 rounded font-label text-label-lg cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_shopping_cart</span>
+            <span>افزودن به سبد خرید — <span id="pd-cta-price" class="tabular-nums">۱,۱۵۰,۰۰۰</span> تومان</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- تب‌های توضیحات فنی، مشخصات محصول، شرایط ارسال و نظرات خریداران -->
+    <section class="bg-light-surface-container-low border-y border-light-outline-variant py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center gap-2 flex-wrap border-b border-light-outline-variant pb-4 mb-6">
+          <button type="button" onclick="switchDetailTab(&#39;tech&#39;)" id="dtab-tech" class="px-5 py-2.5 rounded bg-brand-black text-brand-white font-label text-label-lg cursor-pointer">توضیحات فنی</button>
+          <button type="button" onclick="switchDetailTab(&#39;specs&#39;)" id="dtab-specs" class="px-5 py-2.5 rounded bg-light-surface text-light-on-surface border border-light-outline-variant font-label text-label-lg cursor-pointer">مشخصات محصول</button>
+          <button type="button" onclick="switchDetailTab(&#39;shipping&#39;)" id="dtab-shipping" class="px-5 py-2.5 rounded bg-light-surface text-light-on-surface border border-light-outline-variant font-label text-label-lg cursor-pointer">شرایط ارسال</button>
+          <button type="button" onclick="switchDetailTab(&#39;reviews&#39;)" id="dtab-reviews" class="px-5 py-2.5 rounded bg-light-surface text-light-on-surface border border-light-outline-variant font-label text-label-lg cursor-pointer">نظرات خریداران</button>
+        </div>
+
+        <div id="dpanel-tech" class="bg-light-surface border border-light-outline-variant rounded-md p-6">
+          <h3 class="font-title text-title-lg mb-3">توضیحات فنی چاپ و فایل طراحی</h3>
+          <p class="font-body text-body-lg text-light-on-surface-variant leading-relaxed">
+            چاپ بر روی این محصول با استفاده از دستگاه‌های سابلیمیشن و چاپ UV صنعتی با جوهرهای اورجینال انجام می‌شود تا رنگ‌ها در برابر نور خورشید، شست‌وشو و خط‌وخش کاملاً مقاوم بمانند. در صورت انتخاب بسته محصول + فایل، فایل طراحی با فرمت‌های استاندارد CorelDRAW (CDR) و PDF لایه‌باز در اختیار شما قرار می‌گیرد.
+          </p>
+        </div>
+
+        <div id="dpanel-specs" class="hidden bg-light-surface border border-light-outline-variant rounded-md p-6">
+          <h3 class="font-title text-title-lg mb-4">جدول مشخصات محصول</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-body-md">
+            <div class="flex justify-between p-3 bg-light-surface-container-low rounded"><span>جنس بدنه:</span><span class="font-semibold">سرامیک درجه یک / پوشش براق</span></div>
+            <div class="flex justify-between p-3 bg-light-surface-container-low rounded"><span>فرمت فایل همراه:</span><span class="font-mono">CDR / PDF / SVG</span></div>
+            <div class="flex justify-between p-3 bg-light-surface-container-low rounded"><span>قابلیت شست‌وشو:</span><span class="font-semibold">دارد (ماشین ظرفشویی)</span></div>
+            <div class="flex justify-between p-3 bg-light-surface-container-low rounded"><span>زمان آماده‌سازی:</span><span class="font-semibold tabular-nums">۲۴ تا ۴۸ ساعت کاری</span></div>
+          </div>
+        </div>
+
+        <div id="dpanel-shipping" class="hidden bg-light-surface border border-light-outline-variant rounded-md p-6">
+          <h3 class="font-title text-title-lg mb-3">شرایط ارسال و تحویل فایل دیجیتال</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant">
+            <li>• ارسال سفارش‌های فیزیکی با بسته‌بندی ضربه‌گیر به سراسر کشور از طریق پست پیشتاز و پیک شهری.</li>
+            <li>• فایل‌های دیجیتال خریداری‌شده بلافاصله پس از پرداخت موفق در بخش «فایل‌های خریداری‌شده» حساب کاربری قابل دانلود است.</li>
+            <li>• پشتیبانی تلفنی پیش از ارسال طرح: شماره همراه ۰۹۳۸</li>
+          </ul>
+        </div>
+
+        <div id="dpanel-reviews" class="hidden bg-light-surface border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+          <h3 class="font-title text-title-lg">دیدگاه‌های خریداران تایید شده</h3>
+          <div class="border border-light-outline-variant rounded p-4">
+            <div class="flex items-center justify-between mb-2">
+              <span class="font-title text-title-md">مهدی جلالی</span>
+              <span class="text-label-sm text-success font-semibold">خریدار محصول + فایل</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">«کیفیت چاپ بسیار دقیق بود و فایل CDR همراهش کمک کرد طرح‌های مشابه را هم برای کارگاه خودمان آماده کنیم.»</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- محصولات مرتبط -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+      <h2 data-design-text-token="headline-lg" class="font-headline text-headline-md sm:text-headline-lg text-light-on-surface mb-6">محصولات مرتبط چاپ باستانی</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+        <button type="button" onclick="loadProduct(&#39;chassis-photo&#39;)" class="text-right bg-light-surface border border-light-outline-variant hover:border-brand-black rounded-md overflow-hidden flex flex-col justify-between cursor-pointer">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBExTXNuFrbAOU9BncZLcwAOE_G1lB8xsXMKqs0bnuZZdMXzG85YU-hsnziuJWCFlydakQV-nAIBxXPGmOA9gCEcGb7XI8g1UlwhIO-8XOE3J_DkE9CiuvRsO7BqR6TsD6pNdueyBD9ihfl5dqXCwRONQBuIjX1B4U-wM8I40HzigXX3sxpA7oEJDaPIDlKcMPEi844AXTE0KSlH99Efvbl3DdprSToqi5qN0Jsi-dhB490-68" alt="چاپ عکس روی شاسی" class="w-full aspect-square object-cover" data-stitch-original-src="32885830c91e0839===../../images/cat_chassis.jpg">
+          <div class="p-4">
+            <h3 class="font-title text-title-md">تخته شاسی ۵۰×۷۰ چاپ عکس شخصی</h3>
+            <span class="block mt-2 font-title text-title-md tabular-nums">۴۶۰,۰۰۰ تومان</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="loadProduct(&#39;coloring-kit&#39;)" class="text-right bg-light-surface border border-light-outline-variant hover:border-brand-black rounded-md overflow-hidden flex flex-col justify-between cursor-pointer">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSfhCaeY0CfYhuIHDk7czstHTvDSFVnYOum3sC4O1JGlPqu89-peS3Jm5n7yw5AkonCnFmpvF_IM9diEaYgiACj6hgPK198ktnu5uekNbVuPg807g8kQrIvnJxJAb4eQU3JYaDAjjM2d2jixNy2Snqxi2Uma0ZQ5vWwmmr4B58iPwMSkCbmVSOKhIbytxapYMqqi9_n01eN3zr3J12JKeK5fr0y8c1oomsKfnVM04Azh1biNdd" alt="دلق خام رنگ‌آمیزی" class="w-full aspect-square object-cover" data-stitch-original-src="300e281cf6baa5e9===../../images/cat_coloring.jpg">
+          <div class="p-4">
+            <h3 class="font-title text-title-md">دلق خام رنگ‌آمیزی + پکیج طرح</h3>
+            <span class="block mt-2 font-title text-title-md tabular-nums">۴۱۰,۰۰۰ تومان</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="loadProduct(&#39;leather-bag&#39;)" class="text-right bg-light-surface border border-light-outline-variant hover:border-brand-black rounded-md overflow-hidden flex flex-col justify-between cursor-pointer">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDURBiP1abZzBsNqusiuZfirTxFLTio0HyWHV9i23SnahHkQq638nt0cqWfwHC58L3NcpMfbby4YVCRdcd75pfd9wwXxZWzj92lN8KGNwRBfc6mUMd2_LMN7eN4XIy8UPDX7HQ8MTv7I069xveQxKuU-rwgHRHceZSxw9KkEArfNulr7oaiFPM8aD42_YFn2GpPT2H8vv78sW4QZasGknRutAFykc3vd9cxIeSGfzeC2qDvMMw" alt="کیف دستی چرم طبیعی" class="w-full aspect-square object-cover" data-stitch-original-src="6f8c136808e6c842===../../images/cat_leather.jpg">
+          <div class="p-4">
+            <h3 class="font-title text-title-md">کیف دستی چرم طبیعی دست‌دوز</h3>
+            <span class="block mt-2 font-title text-title-md tabular-nums">۱,۸۹۰,۰۰۰ تومان</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="loadProduct(&#39;cdr-pack&#39;)" class="text-right bg-light-surface border border-light-outline-variant hover:border-brand-black rounded-md overflow-hidden flex flex-col justify-between cursor-pointer">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYCaiMaPD5_uzrdAVZXWYm6iznJyFLaWWmg75Z2IAGfzBXj6NKIKuJW5xENTJEFR2kE52QqkokWesRDMJIbMu5t_ep76BMutx9OV_tu5PPk6wxiJY_qiV9216uzKExYuJXiHKKiTbyvdIOTME8rfTlzpzs_dmPQONJUmj4iDqurZz9j9MG3en43MZ99QFWJjbkEd26jGuAEVfavP0FcKbt4b5CDMOvWzMWPcv88p8vFk4U0A" alt="فایل CorelDRAW" class="w-full aspect-square object-cover" data-stitch-original-src="2264a5d3d94cbc95===../../images/cat_digital.jpg">
+          <div class="p-4">
+            <h3 class="font-title text-title-md">پکیج ۲۵ فایل CorelDRAW تابلو</h3>
+            <span class="block mt-2 font-title text-title-md tabular-nums">۱۹۰,۰۰۰ تومان</span>
+          </div>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- فوتر حرفه‌ای مشکی -->
+  <footer id="footer-contact" class="bg-brand-black text-brand-white border-t border-light-surface-container-high">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="bg-light-primary text-light-on-primary px-2.5 py-1 rounded font-headline text-title-md">چاپ باستانی</span>
+        <span class="font-body text-body-md text-brand-yellow">خلاقیت را به زندگی هدیه بده.</span>
+      </div>
+      <div class="font-body text-body-md text-light-surface-container">
+        شماره همراه فروشگاه: <strong class="text-brand-white tabular-nums">۰۹۳۸</strong>
+      </div>
+    </div>
+  </footer>
+
+  <!-- کشوی سبد خرید -->
+  <aside id="cart-drawer" class="fixed inset-0 z-50 hidden" aria-label="سبد خرید">
+    <div onclick="toggleCartDrawer()" class="fixed inset-0 bg-brand-black/60"></div>
+    <div class="fixed top-0 left-0 bottom-0 w-full max-w-md bg-light-surface text-light-on-surface shadow-xl flex flex-col justify-between p-6 overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-4 mb-4">
+          <h2 class="font-headline text-title-lg">سبد خرید شما</h2>
+          <button type="button" onclick="toggleCartDrawer()" class="w-9 h-9 rounded-full bg-light-surface-container-low flex items-center justify-center cursor-pointer">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div id="cart-items-list" class="flex flex-col gap-3"></div>
+      </div>
+      <div class="border-t border-light-outline-variant pt-4 mt-6 flex flex-col gap-3">
+        <div class="flex items-center justify-between font-title text-title-lg">
+          <span>مجموع:</span>
+          <span id="cart-total-price" class="tabular-nums">۰ تومان</span>
+        </div>
+        <button type="button" onclick="alert(&#39;در حال انتقال به صفحه تسویه حساب...&#39;)" class="w-full bg-light-primary text-light-on-primary py-3 rounded font-label text-label-lg cursor-pointer">ادامه جهت تسویه حساب</button>
+      </div>
+    </div>
+  </aside>
+
+  <script data-stitch-original-script="ebd6dcad0ba423df===../../images/cat_mug.jpg|||300e281cf6baa5e9===../../images/cat_coloring.jpg|||32885830c91e0839===../../images/cat_chassis.jpg|||6f8c136808e6c842===../../images/cat_leather.jpg|||d8ea071f37e33a90===../../images/cat_signage.jpg|||2264a5d3d94cbc95===../../images/cat_digital.jpg|||ebd6dcad0ba423df===../../images/cat_mug.jpg">
+    const catalog = {
+      'custom-mug': {
+        category: 'ماگ و لیوان',
+        sku: 'CB-MUG-204',
+        title: 'تابلو برجسته دکوراتیو و تبلیغاتی پلکسی',
+        desc: 'برش لیزری دقیق با دستگاه CO2 روی پلکسی‌گلاس و مولتی‌استایل، مناسب دفاتر، فروشگاه‌ها و دکوراسیون مدرن.',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBiEsyHV_URXKtW20LWHs88mEI0UJFOK9q41_zxFDj8ho9uj2EzsYX_CR1MZiaceZJQzWo-4SESSkZ-iU-pxYnVm9pmdZIisSHNc8wxFNrVPeSIMGdL32dIsAEji_VQWI9-uhUjBm4TjmOMM9B-hmQgvrpfjwT19BsSI1jvnm7GB5bQFKuyoWfQcafXyJlU03V-avrstYh1kMSgSYD4-u02Rd7A9vSo72fwrTNf4mTLQA',
+        discount: '۲۵٪ صرفه‌جویی',
+        oldPrice: 280000,
+        physicalPrice: 238000,
+        comboPrice: 298000,
+        savings: 65000
+      },
+      'coloring-kit': {
+        category: 'محصولات رنگ‌آمیزی',
+        sku: 'CB-CLR-108',
+        title: 'دلق خام رنگ‌آمیزی + پکیج طرح اختصاصی',
+        desc: 'مجسمه و دلق خام آماده رنگ‌آمیزی با سطح صاف و مقاوم، مناسب کارگاه‌های هنری و کودکان به همراه فایل وکتور الگو و راهنمای رنگ.',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBSfhCaeY0CfYhuIHDk7czstHTvDSFVnYOum3sC4O1JGlPqu89-peS3Jm5n7yw5AkonCnFmpvF_IM9diEaYgiACj6hgPK198ktnu5uekNbVuPg807g8kQrIvnJxJAb4eQU3JYaDAjjM2d2jixNy2Snqxi2Uma0ZQ5vWwmmr4B58iPwMSkCbmVSOKhIbytxapYMqqi9_n01eN3zr3J12JKeK5fr0y8c1oomsKfnVM04Azh1biNdd',
+        discount: '۲۰٪ صرفه‌جویی',
+        oldPrice: 360000,
+        physicalPrice: 320000,
+        comboPrice: 410000,
+        savings: 95000
+      },
+      'chassis-photo': {
+        category: 'عکس روی تخته شاسی',
+        sku: 'CB-CHS-312',
+        title: 'تخته شاسی ۵۰×۷۰ مات ضدخش با چاپ عکس شخصی',
+        desc: 'چاپ عکس با کیفیت لابراتواری روی کاغذ سیلک و مات و نصب دقیق روی تخته شاسی ام‌دی‌اف ۸ میل با نوار دور مشکی.',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBExTXNuFrbAOU9BncZLcwAOE_G1lB8xsXMKqs0bnuZZdMXzG85YU-hsnziuJWCFlydakQV-nAIBxXPGmOA9gCEcGb7XI8g1UlwhIO-8XOE3J_DkE9CiuvRsO7BqR6TsD6pNdueyBD9ihfl5dqXCwRONQBuIjX1B4U-wM8I40HzigXX3sxpA7oEJDaPIDlKcMPEi844AXTE0KSlH99Efvbl3DdprSToqi5qN0Jsi-dhB490-68',
+        discount: 'پرفروش‌ترین',
+        oldPrice: 520000,
+        physicalPrice: 460000,
+        comboPrice: 540000,
+        savings: 80000
+      },
+      'leather-bag': {
+        category: 'محصولات چرمی',
+        sku: 'CB-LTH-501',
+        title: 'کیف دستی چرم طبیعی دست‌دوز (قابل حکاکی نام)',
+        desc: 'چرم طبیعی گاوی دست‌دوز با دوخت موم‌زده و یراق‌آلات مقاوم، همراه با امکان حکاکی لیزری نام و الگوی برش اختصاصی.',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDURBiP1abZzBsNqusiuZfirTxFLTio0HyWHV9i23SnahHkQq638nt0cqWfwHC58L3NcpMfbby4YVCRdcd75pfd9wwXxZWzj92lN8KGNwRBfc6mUMd2_LMN7eN4XIy8UPDX7HQ8MTv7I069xveQxKuU-rwgHRHceZSxw9KkEArfNulr7oaiFPM8aD42_YFn2GpPT2H8vv78sW4QZasGknRutAFykc3vd9cxIeSGfzeC2qDvMMw',
+        discount: '۱۰٪ تخفیف',
+        oldPrice: 2100000,
+        physicalPrice: 1890000,
+        comboPrice: 2050000,
+        savings: 150000
+      },
+      'embossed-sign': {
+        category: 'تابلوهای برجسته',
+        sku: 'CB-SGN-409',
+        title: 'تابلو برجسته دکوراتیو و تبلیغاتی پلکسی',
+        desc: 'برش لیزری دقیق با دستگاه CO2 روی پلکسی‌گلاس و مولتی‌استایل، مناسب دفاتر، فروشگاه‌ها و دکوراسیون مدرن.',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrD4n25FukOL0rE2yaIVTT6PZrT_96J1Y-sFHZb7NxFyZlZPHl9VEiCIpXAzyDc7-nq1nfZTrmGswx9jlo1RdTsfTI6td62euynQOJiHr0razrfKhw8a-aWimrKPRCNm3ghiNiTSb1BdWzX6ODfaciY9EA08p_roBdio3OLMs84W6E7n1-uYuHFmle_2JXtA6nPKdwSjosLUWi0hWEFtxRFGrX8isI30VBToMD-seyf3lmQbazE',
+        discount: '۲۵٪ صرفه‌جویی',
+        oldPrice: 1120000,
+        physicalPrice: 980000,
+        comboPrice: 1150000,
+        savings: 180000
+      },
+      'cdr-pack': {
+        category: 'فایل‌های دیجیتال',
+        sku: 'CB-DIG-901',
+        title: 'پکیج ۲۵ فایل آماده CorelDRAW تابلو و برش لیزر CO2',
+        desc: 'فایل‌های کاملاً وکتور و تست‌شده برای دستگاه‌های برش لیزر CO2 و طراحی تابلوهای برجسته با دانلود فوری پس از پرداخت.',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrCYCaiMaPD5_uzrdAVZXWYm6iznJyFLaWWmg75Z2IAGfzBXj6NKIKuJW5xENTJEFR2kE52QqkokWesRDMJIbMu5t_ep76BMutx9OV_tu5PPk6wxiJY_qiV9216uzKExYuJXiHKKiTbyvdIOTME8rfTlzpzs_dmPQONJUmj4iDqurZz9j9MG3en43MZ99QFWJjbkEd26jGuAEVfavP0FcKbt4b5CDMOvWzMWPcv88p8vFk4U0A',
+        discount: 'دانلود فوری',
+        oldPrice: 240000,
+        physicalPrice: 190000,
+        comboPrice: 190000,
+        savings: 50000
+      }
+    };
+
+    let currentProductId = 'embossed-sign';
+    let purchaseMode = 'combo';
+    let pdQty = 1;
+    let cart = [{ title: 'تابلو برجسته دکوراتیو و تبلیغاتی پلکسی (محصول + فایل)', price: 298000, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBiEsyHV_URXKtW20LWHs88mEI0UJFOK9q41_zxFDj8ho9uj2EzsYX_CR1MZiaceZJQzWo-4SESSkZ-iU-pxYnVm9pmdZIisSHNc8wxFNrVPeSIMGdL32dIsAEji_VQWI9-uhUjBm4TjmOMM9B-hmQgvrpfjwT19BsSI1jvnm7GB5bQFKuyoWfQcafXyJlU03V-avrstYh1kMSgSYD4-u02Rd7A9vSo72fwrTNf4mTLQA' }];
+
+    function fmt(n) { return n.toLocaleString('fa-IR'); }
+
+    function loadProduct(id) {
+      if (!catalog[id]) return;
+      currentProductId = id;
+      const p = catalog[id];
+      document.getElementById('bc-category').textContent = p.category;
+      document.getElementById('bc-title').textContent = p.title;
+      document.getElementById('pd-category-pill').textContent = p.category;
+      document.getElementById('pd-sku').textContent = p.sku;
+      document.getElementById('pd-title').textContent = p.title;
+      document.getElementById('pd-desc').textContent = p.desc;
+      document.getElementById('pd-main-img').src = p.img;
+      document.getElementById('thumb-1').src = p.img;
+      document.getElementById('pd-discount-badge').textContent = p.discount;
+      document.getElementById('pd-price-physical-old').textContent = fmt(p.oldPrice) + ' تومان';
+      document.getElementById('pd-price-physical').textContent = fmt(p.physicalPrice) + ' تومان';
+      document.getElementById('pd-price-combo').textContent = fmt(p.comboPrice) + ' تومان';
+      document.getElementById('pd-savings-badge').textContent = fmt(p.savings) + ' تومان صرفه‌جویی';
+
+      Object.keys(catalog).forEach(k => {
+        const btn = document.getElementById('sw-' + k);
+        if (!btn) return;
+        btn.className = k === id
+          ? 'px-3 py-1 rounded bg-brand-black text-brand-white font-label text-label-sm cursor-pointer'
+          : 'px-3 py-1 rounded bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-sm cursor-pointer';
+      });
+      updateCtaPrice();
+    }
+
+    function selectPurchaseMode(mode) {
+      purchaseMode = mode;
+      const pCard = document.getElementById('opt-physical-card');
+      const cCard = document.getElementById('opt-combo-card');
+      if (mode === 'physical') {
+        pCard.className = 'bg-light-primary-container border-2 border-brand-black rounded p-3.5 flex flex-col justify-between gap-2 cursor-pointer';
+        cCard.className = 'bg-light-surface border border-light-outline-variant rounded p-3.5 flex flex-col justify-between gap-2 cursor-pointer';
+      } else {
+        cCard.className = 'bg-light-primary-container border-2 border-brand-black rounded p-3.5 flex flex-col justify-between gap-2 cursor-pointer';
+        pCard.className = 'bg-light-surface border border-light-outline-variant rounded p-3.5 flex flex-col justify-between gap-2 cursor-pointer';
+      }
+      updateCtaPrice();
+    }
+
+    function updateCtaPrice() {
+      const p = catalog[currentProductId];
+      const unit = purchaseMode === 'combo' ? p.comboPrice : p.physicalPrice;
+      document.getElementById('pd-cta-price').textContent = fmt(unit * pdQty);
+    }
+
+    function changePdQty(delta) {
+      pdQty = Math.max(1, pdQty + delta);
+      document.getElementById('pd-qty').textContent = fmt(pdQty);
+      updateCtaPrice();
+    }
+
+    function setGalleryImage(src) {
+      document.getElementById('pd-main-img').src = src;
+    }
+
+    function selectColor(btn) {
+      Array.from(btn.parentElement.children).forEach(el => {
+        el.className = 'px-3 py-1.5 rounded border border-light-outline-variant font-label text-label-sm bg-light-surface cursor-pointer';
+      });
+      btn.className = 'px-3 py-1.5 rounded border-2 border-brand-black font-label text-label-sm bg-light-surface cursor-pointer';
+    }
+
+    function handleCustomUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        document.getElementById('pd-custom-preview-img').src = ev.target.result;
+        document.getElementById('pd-custom-overlay').classList.remove('hidden');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function switchDetailTab(tab) {
+      ['tech', 'specs', 'shipping', 'reviews'].forEach(t => {
+        const btn = document.getElementById('dtab-' + t);
+        const panel = document.getElementById('dpanel-' + t);
+        if (t === tab) {
+          btn.className = 'px-5 py-2.5 rounded bg-brand-black text-brand-white font-label text-label-lg cursor-pointer';
+          panel.classList.remove('hidden');
+        } else {
+          btn.className = 'px-5 py-2.5 rounded bg-light-surface text-light-on-surface border border-light-outline-variant font-label text-label-lg cursor-pointer';
+          panel.classList.add('hidden');
+        }
+      });
+    }
+
+    function addCurrentProductToCart() {
+      const p = catalog[currentProductId];
+      const unit = purchaseMode === 'combo' ? p.comboPrice : p.physicalPrice;
+      const suffix = purchaseMode === 'combo' ? ' (محصول + فایل)' : ' (فیزیکی)';
+      cart.push({ title: p.title + suffix, price: unit, qty: pdQty, img: p.img });
+      renderCart();
+      toggleCartDrawer(true);
+    }
+
+    function renderCart() {
+      const list = document.getElementById('cart-items-list');
+      list.innerHTML = '';
+      let total = 0, count = 0;
+      cart.forEach(item => {
+        total += item.price * item.qty;
+        count += item.qty;
+        list.innerHTML += `
+          <div class="flex items-center gap-3 border border-light-outline-variant rounded p-2.5">
+            <img src="${item.img}" alt="${item.title}" class="w-12 h-12 object-cover rounded shrink-0" />
+            <div class="flex-1 min-w-0">
+              <div class="font-label text-label-sm truncate">${item.title}</div>
+              <div class="text-label-sm text-light-on-surface-variant tabular-nums">${fmt(item.price)} × ${fmt(item.qty)}</div>
+            </div>
+          </div>
+        `;
+      });
+      document.getElementById('cart-count-badge').textContent = fmt(count);
+      document.getElementById('cart-total-price').textContent = fmt(total) + ' تومان';
+    }
+
+    function toggleCartDrawer(forceOpen) {
+      const el = document.getElementById('cart-drawer');
+      if (forceOpen === true) el.classList.remove('hidden');
+      else el.classList.toggle('hidden');
+    }
+
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const pid = params.get('product');
+      if (pid && catalog[pid]) loadProduct(pid);
+    } catch (e) {}
+
+    renderCart();
+  </script>
+
+  <!-- پنل و ابزار ویرایش متن و تصویر مخصوص مدیر فروشگاه -->
+  <div id="cb-admin-root">
+    <button type="button" id="cb-admin-trigger" onclick="cbOpenAdminLogin()" title="ورود مدیر برای ویرایش متن و عکس" class="fixed bottom-4 right-4 z-50 inline-flex items-center gap-1.5 bg-brand-black text-brand-yellow border border-brand-yellow px-3.5 py-2 rounded-full font-label text-label-sm shadow-lg cursor-pointer">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+      <span>ویرایش مدیر</span>
+    </button>
+
+    <div id="cb-admin-toolbar" class="hidden fixed bottom-4 right-4 left-4 sm:left-auto z-50 bg-brand-black text-brand-white border border-brand-yellow rounded-lg p-3 shadow-xl flex flex-wrap items-center gap-3">
+      <span class="bg-light-primary text-light-on-primary px-2.5 py-1 rounded font-label text-label-sm">حالت ویرایش مدیر فعال</span>
+      <span class="text-label-sm text-light-surface-container">روی هر متن کلیک و تایپ کنید؛ روی هر عکس کلیک کنید تا تصویر جدید آپلود شود.</span>
+      <div class="flex items-center gap-2 mr-auto">
+        <button type="button" onclick="cbSaveAdminChanges()" class="bg-success text-on-success px-3 py-1.5 rounded font-label text-label-sm cursor-pointer">ذخیره تغییرات</button>
+        <button type="button" onclick="cbResetAdminChanges()" class="bg-light-secondary text-light-on-secondary px-3 py-1.5 rounded font-label text-label-sm cursor-pointer">بازنشانی</button>
+        <button type="button" onclick="cbExitAdminMode()" class="border border-light-outline px-3 py-1.5 rounded font-label text-label-sm cursor-pointer">خروج</button>
+      </div>
+    </div>
+
+    <div id="cb-admin-login-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-brand-black/60">
+      <div class="bg-light-surface text-light-on-surface rounded-lg max-w-sm w-full p-6 flex flex-col gap-4 border border-light-outline-variant">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+          <h2 class="font-headline text-title-lg">ورود مدیر چاپ باستانی</h2>
+          <button type="button" onclick="cbCloseAdminLogin()" class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center cursor-pointer">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant">برای فعال‌سازی ویرایش متن‌ها و تعویض تصاویر، رمز اختصاصی مدیر فروشگاه را وارد کنید.</p>
+        <input id="cb-admin-pin" type="password" placeholder="رمز مدیر..." class="rounded border-light-outline-variant text-body-md px-3 py-2">
+        <span id="cb-admin-err" class="hidden text-label-sm text-light-secondary">رمز وارد شده نادرست است.</span>
+        <button type="button" onclick="cbVerifyAdmin()" class="bg-light-primary text-light-on-primary py-2.5 rounded font-label text-label-lg cursor-pointer">ورود و فعال‌سازی ویرایش</button>
+      </div>
+    </div>
+
+    <input id="cb-admin-img-picker" type="file" accept="image/*" class="hidden">
+  </div>
+  <script>
+    (function() {
+      const PAGE_KEY = 'cb_cms_' + (window.location.pathname || 'page');
+      let adminActive = false;
+      let targetImg = null;
+
+      function applySavedState() {
+        try {
+          const raw = localStorage.getItem(PAGE_KEY);
+          if (!raw) return;
+          const data = JSON.parse(raw);
+          if (data.texts) {
+            const nodes = document.querySelectorAll('h1,h2,h3,h4,p,span,a,button');
+            Object.keys(data.texts).forEach(idx => {
+              if (nodes[idx] && !nodes[idx].closest('#cb-admin-root')) {
+                nodes[idx].textContent = data.texts[idx];
+              }
+            });
+          }
+          if (data.images) {
+            const imgs = document.querySelectorAll('img');
+            Object.keys(data.images).forEach(idx => {
+              if (imgs[idx]) imgs[idx].src = data.images[idx];
+            });
+          }
+        } catch (e) {}
+      }
+
+      window.cbOpenAdminLogin = function() {
+        document.getElementById('cb-admin-login-modal').classList.remove('hidden');
+      };
+      window.cbCloseAdminLogin = function() {
+        document.getElementById('cb-admin-login-modal').classList.add('hidden');
+      };
+      window.cbVerifyAdmin = function() {
+        const pin = document.getElementById('cb-admin-pin').value.trim();
+        if (pin === '2560408651Ali@') {
+          document.getElementById('cb-admin-err').classList.add('hidden');
+          cbCloseAdminLogin();
+          cbEnableAdminMode();
+        } else {
+          document.getElementById('cb-admin-err').classList.remove('hidden');
+        }
+      };
+
+      function cbEnableAdminMode() {
+        adminActive = true;
+        document.getElementById('cb-admin-trigger').classList.add('hidden');
+        document.getElementById('cb-admin-toolbar').classList.remove('hidden');
+        document.querySelectorAll('h1,h2,h3,h4,p,span').forEach(el => {
+          if (el.closest('#cb-admin-root') || el.children.length > 0) return;
+          el.setAttribute('contenteditable', 'true');
+          el.style.outline = '1px dashed #FFD400';
+        });
+        document.querySelectorAll('img').forEach(img => {
+          img.style.outline = '2px dashed #E52323';
+          img.style.cursor = 'pointer';
+          img.title = 'برای تغییر تصویر کلیک کنید';
+          img.addEventListener('click', function(e) {
+            if (!adminActive) return;
+            e.preventDefault();
+            e.stopPropagation();
+            targetImg = img;
+            document.getElementById('cb-admin-img-picker').click();
+          });
+        });
+      }
+
+      document.getElementById('cb-admin-img-picker').addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        if (!file || !targetImg) return;
+        const reader = new FileReader();
+        reader.onload = function(ev) {
+          targetImg.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+
+      window.cbSaveAdminChanges = function() {
+        try {
+          const texts = {};
+          document.querySelectorAll('h1,h2,h3,h4,p,span,a,button').forEach((el, idx) => {
+            if (!el.closest('#cb-admin-root') && el.getAttribute('contenteditable') === 'true') {
+              texts[idx] = el.textContent;
+            }
+          });
+          const images = {};
+          document.querySelectorAll('img').forEach((img, idx) => {
+            if (img.src.startsWith('data:')) images[idx] = img.src;
+          });
+          localStorage.setItem(PAGE_KEY, JSON.stringify({ texts, images }));
+          alert('تغییرات متن و تصویر با موفقیت ذخیره شد.');
+        } catch (e) {
+          alert('تغییرات روی صفحه اعمال شد.');
+        }
+      };
+
+      window.cbResetAdminChanges = function() {
+        try { localStorage.removeItem(PAGE_KEY); } catch (e) {}
+        window.location.reload();
+      };
+
+      window.cbExitAdminMode = function() {
+        adminActive = false;
+        document.getElementById('cb-admin-toolbar').classList.add('hidden');
+        document.getElementById('cb-admin-trigger').classList.remove('hidden');
+        document.querySelectorAll('[contenteditable="true"]').forEach(el => {
+          el.removeAttribute('contenteditable');
+          el.style.outline = '';
+        });
+        document.querySelectorAll('img').forEach(img => {
+          img.style.outline = '';
+          img.style.cursor = '';
+        });
+      };
+
+      applySavedState();
+    })();
+  </script>
+
+
+
+</body></html>

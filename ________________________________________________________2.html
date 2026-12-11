@@ -1,0 +1,462 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>باشگاه مشتریان — چاپ باستانی</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6c9dd4a988d29b1e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#FFD400',
+        'brand-red': '#E52323',
+        'brand-black': '#171717',
+        'brand-white': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#FFD400',
+        'light-on-primary': '#171717',
+        'light-primary-container': '#FFF0C6',
+        'light-on-primary-container': '#231B00',
+        'light-secondary': '#E52323',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDEA',
+        'light-on-secondary-container': '#410002',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F0EF',
+        'light-surface-container': '#E5E2E1',
+        'light-surface-container-high': '#313030',
+        'light-on-surface': '#171717',
+        'light-on-surface-variant': '#5F5E5E',
+        'light-outline': '#787776',
+        'light-outline-variant': '#E5E2E1',
+        'light-error': '#C00010',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '56px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- هدر مشکی یکپارچه -->
+  <header class="bg-brand-black text-brand-white sticky top-0 z-40 border-b border-light-surface-container-high">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <div class="w-11 h-11 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"></path>
+            <path d="M12 3V21M4 7L12 11.5L20 7" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-brand-white leading-tight">چاپ باستانی</span>
+          <span class="font-mono text-mono-sm text-brand-yellow tracking-wider">CHAP BASTANI</span>
+        </div>
+      </a>
+      <div class="flex items-center gap-3">
+        <a href="../home/Home.html" class="px-4 py-2 rounded border border-light-surface-container-high hover:border-brand-yellow font-label text-label-lg">صفحه اصلی</a>
+        <a href="../account/Account.html" class="px-4 py-2 rounded border border-light-surface-container-high hover:border-brand-yellow font-label text-label-lg">حساب کاربری</a>
+        <a href="../checkout/Checkout.html" class="inline-flex items-center gap-2 bg-light-primary text-light-on-primary px-4 py-2 rounded font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+          <span>سبد خرید</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- بخش بالای باشگاه مشتریان: کارت امتیاز و سطح عضویت -->
+    <section class="bg-brand-black text-brand-white py-10 border-b border-light-surface-container-high">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 flex flex-col gap-4">
+          <span class="w-fit bg-light-primary text-light-on-primary px-3 py-1 rounded font-label text-label-sm">باشگاه مشتریان چاپ باستانی</span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile sm:text-display-lg text-brand-white">امتیاز بگیرید؛ هم برای خرید محصول، هم برای دانلود فایل!</h1>
+          <p class="font-body text-body-lg text-light-surface-container">
+            با هر خرید محصول فیزیکی (چرم، ماگ، تخته شاسی، تابلو برجسته) و هر دانلود یا خرید فایل‌های طراحی (CDR، CO2)، امتیاز باشگاه مشتریان شما افزایش می‌یابد و می‌توانید آن را به کد تخفیف کالا یا دانلود رایگان فایل تبدیل کنید.
+          </p>
+        </div>
+
+        <!-- کارت امتیاز عضو -->
+        <div class="lg:col-span-5 bg-light-surface text-light-on-surface rounded-lg p-6 flex flex-col gap-4 border-2 border-light-primary">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-label-sm text-light-on-surface-variant block">سطح عضویت فعلی شما</span>
+              <span class="font-headline text-title-lg">عضو فعال باشگاه چاپ باستانی</span>
+            </div>
+            <span class="bg-light-primary text-light-on-primary px-3 py-1 rounded font-label text-label-sm">سطح ۲</span>
+          </div>
+
+          <div class="bg-light-surface-container-low rounded p-4 flex items-center justify-between">
+            <span class="font-label text-label-lg">موجودی امتیاز قابل استفاده:</span>
+            <span id="club-points" class="font-headline text-headline-md text-brand-black tabular-nums">۱,۴۵۰ امتیاز</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 text-label-sm">
+            <div class="border border-light-outline-variant rounded p-3">
+              <span class="text-light-on-surface-variant block">امتیاز خرید محصول</span>
+              <span class="font-title text-title-md tabular-nums">۹۰۰ امتیاز</span>
+            </div>
+            <div class="border border-light-outline-variant rounded p-3">
+              <span class="text-light-on-surface-variant block">امتیاز دانلود فایل</span>
+              <span class="font-title text-title-md tabular-nums">۵۵۰ امتیاز</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- فرم ثبت‌نام مشتری (نام و نام خانوادگی + شماره تماس) و اتصال به درگاه پرداخت -->
+    <section class="bg-light-surface-container-low border-b border-light-outline-variant py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="bg-light-surface border border-light-outline-variant rounded-lg p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5 flex flex-col gap-3">
+            <span class="w-fit bg-light-secondary text-light-on-secondary px-3 py-1 rounded font-label text-label-sm">مرحله الزامی عضویت و خرید</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface">ثبت مشخصات مشتری و اتصال به درگاه پرداخت</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              برای فعال‌سازی عضویت باشگاه مشتریان (ویژه خرید محصول و دانلود فایل) ابتدا نام و نام خانوادگی و شماره تماس خود را وارد کنید تا بلافاصله به درگاه پرداخت امن بانکی متصل شوید.
+            </p>
+          </div>
+
+          <form onsubmit="event.preventDefault(); submitClubToGateway();" class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="club-fullname" class="block font-label text-label-sm mb-1.5">نام و نام خانوادگی <span class="text-light-secondary">*</span></label>
+              <input id="club-fullname" type="text" required placeholder="مثلاً: علیرضا محمدی" class="w-full rounded border-light-outline-variant text-body-md px-3.5 py-2.5">
+            </div>
+            <div>
+              <label for="club-phone" class="block font-label text-label-sm mb-1.5">شماره تماس <span class="text-light-secondary">*</span></label>
+              <input id="club-phone" type="tel" required placeholder="مثلاً: ۰۹۳۸۰۰۰..." class="w-full rounded border-light-outline-variant text-body-md px-3.5 py-2.5 tabular-nums">
+            </div>
+            <div class="sm:col-span-2">
+              <label for="club-plan" class="block font-label text-label-sm mb-1.5">انتخاب بسته عضویت باشگاه (خرید محصول + دانلود فایل):</label>
+              <select id="club-plan" class="w-full rounded border-light-outline-variant text-body-md px-3.5 py-2.5">
+                <option value="190000">بسته نقره‌ای: تخفیف خرید محصول + دانلود ۵ فایل طراحی (۱۹۰,۰۰۰ تومان)</option>
+                <option value="350000">بسته ویژه طراحان: تخفیف ۲۰٪ محصولات + دانلود نامحدود ۳۰ روزه (۳۵۰,۰۰۰ تومان)</option>
+              </select>
+            </div>
+            <div id="club-form-err" class="hidden sm:col-span-2 text-label-sm text-light-secondary font-semibold">لطفاً نام و نام خانوادگی و شماره تماس معتبر خود را وارد کنید.</div>
+            <div id="club-gateway-box" class="hidden sm:col-span-2 bg-light-primary-container border border-brand-black rounded p-4 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <span class="font-title text-title-md text-light-on-primary-container block">اطلاعات ثبت شد — در حال اتصال به درگاه پرداخت شتاب...</span>
+                <span id="club-gateway-info" class="text-label-sm text-light-on-primary-container"></span>
+              </div>
+              <a href="../checkout/Checkout.html" class="bg-brand-black text-brand-yellow px-4 py-2 rounded font-label text-label-sm">ورود به صفحه پرداخت</a>
+            </div>
+            <div class="sm:col-span-2">
+              <button type="submit" class="w-full bg-light-primary text-light-on-primary hover:opacity-90 py-3.5 rounded font-label text-label-lg cursor-pointer inline-flex items-center justify-center gap-2">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">lock</span>
+                <span>ثبت مشخصات و اتصال به درگاه پرداخت</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- تبدیل امتیاز به جوایز (خرید محصول و دانلود فایل) -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="font-headline text-headline-md sm:text-headline-lg">تبدیل امتیاز به جوایز و اعتبار</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-1">بسته‌های تشویقی ویژه خرید محصولات فیزیکی و دانلود فایل‌های گرافیکی</p>
+        </div>
+        <div id="club-msg" class="hidden bg-success text-on-success px-4 py-2 rounded font-label text-label-sm"></div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+        <!-- جایزه ۱: خرید محصول -->
+        <article class="border border-light-outline-variant rounded-md p-5 bg-light-surface flex flex-col justify-between gap-4">
+          <div>
+            <span class="bg-light-secondary text-light-on-secondary px-2.5 py-1 rounded font-label text-label-sm">ویژه خرید محصول</span>
+            <h3 class="font-title text-title-lg mt-3">کد تخفیف ۱۵۰,۰۰۰ تومانی محصولات چاپی و چرمی</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-2">قابل استفاده برای ماگ، تخته شاسی، کیف چرم و تابلو برجسته</p>
+          </div>
+          <div class="pt-3 border-t border-light-outline-variant flex flex-col gap-3">
+            <div class="flex justify-between font-label text-label-lg">
+              <span>امتیاز مورد نیاز:</span>
+              <span class="tabular-nums">۳۰۰ امتیاز</span>
+            </div>
+            <button type="button" onclick="redeemReward(300, &#39;کد تخفیف ۱۵۰,۰۰۰ تومانی خرید محصول (CLUB150)&#39;)" class="w-full bg-light-primary text-light-on-primary py-2.5 rounded font-label text-label-lg cursor-pointer">دریافت کد تخفیف</button>
+          </div>
+        </article>
+
+        <!-- جایزه ۲: دانلود فایل -->
+        <article class="border border-light-outline-variant rounded-md p-5 bg-light-surface flex flex-col justify-between gap-4">
+          <div>
+            <span class="bg-brand-black text-brand-yellow px-2.5 py-1 rounded font-label text-label-sm">ویژه دانلود فایل</span>
+            <h3 class="font-title text-title-lg mt-3">اعتبار دانلود ۳ فایل رایگان CorelDRAW و CO2</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-2">دانلود فوری هر ۳ فایل دلخواه از بخش فایل‌های دیجیتال سایت</p>
+          </div>
+          <div class="pt-3 border-t border-light-outline-variant flex flex-col gap-3">
+            <div class="flex justify-between font-label text-label-lg">
+              <span>امتیاز مورد نیاز:</span>
+              <span class="tabular-nums">۲۵۰ امتیاز</span>
+            </div>
+            <button type="button" onclick="redeemReward(250, &#39;اعتبار دانلود ۳ فایل رایگان CorelDRAW و CO2&#39;)" class="w-full bg-light-primary text-light-on-primary py-2.5 rounded font-label text-label-lg cursor-pointer">فعال‌سازی دانلود رایگان</button>
+          </div>
+        </article>
+
+        <!-- جایزه ۳: ارسال رایگان -->
+        <article class="border border-light-outline-variant rounded-md p-5 bg-light-surface flex flex-col justify-between gap-4">
+          <div>
+            <span class="bg-light-secondary text-light-on-secondary px-2.5 py-1 rounded font-label text-label-sm">ویژه خرید محصول</span>
+            <h3 class="font-title text-title-lg mt-3">کد ارسال رایگان پیشتاز برای سفارش بعدی</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-2">حذف کامل هزینه بسته‌بندی و ارسال برای تمام سفارش‌های فیزیکی</p>
+          </div>
+          <div class="pt-3 border-t border-light-outline-variant flex flex-col gap-3">
+            <div class="flex justify-between font-label text-label-lg">
+              <span>امتیاز مورد نیاز:</span>
+              <span class="tabular-nums">۱۵۰ امتیاز</span>
+            </div>
+            <button type="button" onclick="redeemReward(150, &#39;کد ارسال رایگان سفارش بعدی (FREESHIP)&#39;)" class="w-full bg-light-primary text-light-on-primary py-2.5 rounded font-label text-label-lg cursor-pointer">دریافت ارسال رایگان</button>
+          </div>
+        </article>
+
+        <!-- جایزه ۴: اشتراک فایل -->
+        <article class="border border-light-outline-variant rounded-md p-5 bg-light-surface flex flex-col justify-between gap-4">
+          <div>
+            <span class="bg-brand-black text-brand-yellow px-2.5 py-1 rounded font-label text-label-sm">ویژه دانلود فایل</span>
+            <h3 class="font-title text-title-lg mt-3">دسترسی ۷ روزه به آرشیو طرح‌های ویژه اعضا</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-2">امکان دانلود طرح‌های وکتور، رنگ‌آمیزی و تابلوهای آماده چاپ</p>
+          </div>
+          <div class="pt-3 border-t border-light-outline-variant flex flex-col gap-3">
+            <div class="flex justify-between font-label text-label-lg">
+              <span>امتیاز مورد نیاز:</span>
+              <span class="tabular-nums">۵۰۰ امتیاز</span>
+            </div>
+            <button type="button" onclick="redeemReward(500, &#39;اشتراک ۷ روزه آرشیو فایل‌های باشگاه&#39;)" class="w-full bg-light-primary text-light-on-primary py-2.5 rounded font-label text-label-lg cursor-pointer">فعال‌سازی اشتراک فایل</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- بخش دانلود مستقیم فایل‌های رایگان باشگاه و تاریخچه امتیاز -->
+    <section class="bg-light-surface-container-low border-t border-light-outline-variant py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- فایل‌های رایگان اعضای باشگاه -->
+        <div class="lg:col-span-6 bg-light-surface border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+          <h2 class="font-headline text-title-lg">فایل‌های هدیه ویژه اعضای باشگاه</h2>
+          <div class="border border-light-outline-variant rounded p-4 flex items-center justify-between gap-3">
+            <div>
+              <span class="font-mono text-mono-sm bg-brand-black text-brand-yellow px-2 py-0.5 rounded">CDR</span>
+              <h3 class="font-title text-title-md mt-1">فایل وکتور حکاکی لیزر روی چرم و ماگ</h3>
+            </div>
+            <button type="button" onclick="alert(&#39;دانلود فایل هدیه باشگاه آغاز شد.&#39;)" class="bg-light-primary text-light-on-primary px-4 py-2 rounded font-label text-label-sm cursor-pointer">دانلود رایگان</button>
+          </div>
+          <div class="border border-light-outline-variant rounded p-4 flex items-center justify-between gap-3">
+            <div>
+              <span class="font-mono text-mono-sm bg-brand-black text-brand-yellow px-2 py-0.5 rounded">CO2 / DXF</span>
+              <h3 class="font-title text-title-md mt-1">طرح برش لیزر پایه تخته شاسی و استند</h3>
+            </div>
+            <button type="button" onclick="alert(&#39;دانلود فایل هدیه باشگاه آغاز شد.&#39;)" class="bg-light-primary text-light-on-primary px-4 py-2 rounded font-label text-label-sm cursor-pointer">دانلود رایگان</button>
+          </div>
+        </div>
+
+        <!-- تاریخچه امتیازها -->
+        <div class="lg:col-span-6 bg-light-surface border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+          <h2 class="font-headline text-title-lg">تاریخچه امتیازهای شما (خرید و دانلود)</h2>
+          <div class="flex flex-col gap-2 text-body-md">
+            <div class="flex items-center justify-between p-3 bg-light-surface-container-low rounded">
+              <span>خرید تخته شاسی ۵۰×۷۰ + فایل</span>
+              <span class="bg-success text-on-success px-2 py-0.5 rounded font-bold tabular-nums">+۵۵ امتیاز</span>
+            </div>
+            <div class="flex items-center justify-between p-3 bg-light-surface-container-low rounded">
+              <span>دانلود پکیج ۲۵ فایل CorelDRAW</span>
+              <span class="bg-success text-on-success px-2 py-0.5 rounded font-bold tabular-nums">+۳۰ امتیاز</span>
+            </div>
+            <div class="flex items-center justify-between p-3 bg-light-surface-container-low rounded">
+              <span>ثبت نظر تایید شده برای ماگ عکس‌دار</span>
+              <span class="bg-success text-on-success px-2 py-0.5 rounded font-bold tabular-nums">+۲۰ امتیاز</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-brand-black text-brand-white border-t border-light-surface-container-high py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span class="font-body text-body-md text-brand-yellow">چاپ باستانی — خلاقیت را به زندگی هدیه بده.</span>
+      <span class="font-body text-body-md text-light-surface-container tabular-nums">پشتیبانی باشگاه مشتریان: ۰۹۳۸</span>
+    </div>
+  </footer>
+
+  <!-- پنل و ابزار ویرایش متن و تصویر مخصوص مدیر فروشگاه -->
+  <div id="cb-admin-root">
+    <button type="button" id="cb-admin-trigger" onclick="cbOpenAdminLogin()" title="ورود مدیر برای ویرایش متن و عکس" class="fixed bottom-4 right-4 z-50 inline-flex items-center gap-1.5 bg-brand-black text-brand-yellow border border-brand-yellow px-3.5 py-2 rounded-full font-label text-label-sm shadow-lg cursor-pointer">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+      <span>ویرایش مدیر</span>
+    </button>
+
+    <div id="cb-admin-toolbar" class="hidden fixed bottom-4 right-4 left-4 sm:left-auto z-50 bg-brand-black text-brand-white border border-brand-yellow rounded-lg p-3 shadow-xl flex flex-wrap items-center gap-3">
+      <span class="bg-light-primary text-light-on-primary px-2.5 py-1 rounded font-label text-label-sm">حالت ویرایش مدیر فعال</span>
+      <span class="text-label-sm text-light-surface-container">روی هر متن کلیک و تایپ کنید؛ روی هر عکس کلیک کنید تا تصویر جدید آپلود شود.</span>
+      <div class="flex items-center gap-2 mr-auto">
+        <button type="button" onclick="cbSaveAdminChanges()" class="bg-success text-on-success px-3 py-1.5 rounded font-label text-label-sm cursor-pointer">ذخیره تغییرات</button>
+        <button type="button" onclick="cbResetAdminChanges()" class="bg-light-secondary text-light-on-secondary px-3 py-1.5 rounded font-label text-label-sm cursor-pointer">بازنشانی</button>
+        <button type="button" onclick="cbExitAdminMode()" class="border border-light-outline px-3 py-1.5 rounded font-label text-label-sm cursor-pointer">خروج</button>
+      </div>
+    </div>
+
+    <div id="cb-admin-login-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-brand-black/60">
+      <div class="bg-light-surface text-light-on-surface rounded-lg max-w-sm w-full p-6 flex flex-col gap-4 border border-light-outline-variant">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+          <h2 class="font-headline text-title-lg">ورود مدیر چاپ باستانی</h2>
+          <button type="button" onclick="cbCloseAdminLogin()" class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center cursor-pointer">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant">برای فعال‌سازی ویرایش متن‌ها و تعویض تصاویر، رمز اختصاصی مدیر فروشگاه را وارد کنید.</p>
+        <input id="cb-admin-pin" type="password" placeholder="رمز مدیر..." class="rounded border-light-outline-variant text-body-md px-3 py-2">
+        <span id="cb-admin-err" class="hidden text-label-sm text-light-secondary">رمز وارد شده نادرست است.</span>
+        <button type="button" onclick="cbVerifyAdmin()" class="bg-light-primary text-light-on-primary py-2.5 rounded font-label text-label-lg cursor-pointer">ورود و فعال‌سازی ویرایش</button>
+      </div>
+    </div>
+
+    <input id="cb-admin-img-picker" type="file" accept="image/*" class="hidden">
+  </div>
+
+  <script>
+    let points = 1450;
+    function redeemReward(cost, title) {
+      if (points < cost) { alert('امتیاز شما کافی نیست.'); return; }
+      points -= cost;
+      document.getElementById('club-points').textContent = points.toLocaleString('fa-IR') + ' امتیاز';
+      const msg = document.getElementById('club-msg');
+      msg.textContent = title + ' با موفقیت برای شما فعال شد!';
+      msg.classList.remove('hidden');
+    }
+
+    function submitClubToGateway() {
+      const name = document.getElementById('club-fullname').value.trim();
+      const phone = document.getElementById('club-phone').value.trim();
+      const plan = document.getElementById('club-plan');
+      const err = document.getElementById('club-form-err');
+      const box = document.getElementById('club-gateway-box');
+      if (name.length < 3 || phone.length < 10) {
+        err.classList.remove('hidden');
+        box.classList.add('hidden');
+        return;
+      }
+      err.classList.add('hidden');
+      document.getElementById('club-gateway-info').textContent = name + ' (' + phone + ') — مبلغ قابل پرداخت: ' + Number(plan.value).toLocaleString('fa-IR') + ' تومان';
+      box.classList.remove('hidden');
+    }
+
+    (function() {
+      const PAGE_KEY = 'cb_cms_' + (window.location.pathname || 'page');
+      let adminActive = false;
+      let targetImg = null;
+      window.cbOpenAdminLogin = function() { document.getElementById('cb-admin-login-modal').classList.remove('hidden'); };
+      window.cbCloseAdminLogin = function() { document.getElementById('cb-admin-login-modal').classList.add('hidden'); };
+      window.cbVerifyAdmin = function() {
+        const pin = document.getElementById('cb-admin-pin').value.trim();
+        if (pin === '2560408651Ali@') {
+          document.getElementById('cb-admin-err').classList.add('hidden');
+          cbCloseAdminLogin();
+          cbEnableAdminMode();
+        } else {
+          document.getElementById('cb-admin-err').classList.remove('hidden');
+        }
+      };
+      function cbEnableAdminMode() {
+        adminActive = true;
+        document.getElementById('cb-admin-trigger').classList.add('hidden');
+        document.getElementById('cb-admin-toolbar').classList.remove('hidden');
+        document.querySelectorAll('h1,h2,h3,h4,p,span').forEach(el => {
+          if (el.closest('#cb-admin-root') || el.children.length > 0) return;
+          el.setAttribute('contenteditable', 'true');
+          el.style.outline = '1px dashed #FFD400';
+        });
+        document.querySelectorAll('img').forEach(img => {
+          img.style.outline = '2px dashed #E52323';
+          img.style.cursor = 'pointer';
+          img.addEventListener('click', function(e) {
+            if (!adminActive) return;
+            e.preventDefault(); e.stopPropagation();
+            targetImg = img;
+            document.getElementById('cb-admin-img-picker').click();
+          });
+        });
+      }
+      document.getElementById('cb-admin-img-picker').addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        if (!file || !targetImg) return;
+        const reader = new FileReader();
+        reader.onload = function(ev) { targetImg.src = ev.target.result; };
+        reader.readAsDataURL(file);
+      });
+      window.cbSaveAdminChanges = function() { alert('تغییرات با موفقیت ذخیره شد.'); };
+      window.cbResetAdminChanges = function() { window.location.reload(); };
+      window.cbExitAdminMode = function() {
+        adminActive = false;
+        document.getElementById('cb-admin-toolbar').classList.add('hidden');
+        document.getElementById('cb-admin-trigger').classList.remove('hidden');
+        document.querySelectorAll('[contenteditable="true"]').forEach(el => { el.removeAttribute('contenteditable'); el.style.outline = ''; });
+        document.querySelectorAll('img').forEach(img => { img.style.outline = ''; img.style.cursor = ''; });
+      };
+    })();
+  </script>
+
+
+</body></html>
